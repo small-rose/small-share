@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /share-demo
+spring:
+  servlet:
+    multipart:
+      max-file-size: 2048MB
+      max-request-size: 100MB
+  thymeleaf:
+    cache: false # 开发期关闭缓存，修改HTML实时生效
+
+app:
+  upload-dir: /data/shared-data/  # 文件存储目录（相对路径）
+  text-file: shared-text.txt  # 共享文本文件
+
+logging:
+  file:
+    path: ./logs/
